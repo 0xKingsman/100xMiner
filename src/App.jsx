@@ -61,8 +61,8 @@ export default function MinerWebsite() {
 
   const getWalletAddress = () => {
     return formData.network === 'solana' 
-      ? 'Ad3LCYWqj6NuCvu9zPZpW9okK3KscSb6WqhYDtDaT3Sx'
-      : '0xb3D6a5B6310C618A35cd1D9653860F9cF5345683';
+      ? '24QhSA8vUDYWxQtHbkYePpPfHGzn7fttyBbEQdk3PmDy'
+      : '0x8052459E27431aF826217366000081F30e36F5f1';
   };
 
   const calculateAmount = () => {
